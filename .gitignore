@@ -1,0 +1,13 @@
+# File cấu hình nhạy cảm / mật khẩu
+.env
+.env.local
+
+# Thư mục thư viện & build (nếu sau này có dùng Node/Vite)
+node_modules/
+dist/
+
+# File rác của hệ điều hành & trình soạn thảo
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
