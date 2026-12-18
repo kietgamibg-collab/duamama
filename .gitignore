@@ -11,3 +11,5 @@ dist/
 Thumbs.db
 .vscode/
 *.log
+wp-config.php
+*.sql
